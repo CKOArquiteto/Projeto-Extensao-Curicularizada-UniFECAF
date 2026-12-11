@@ -3,7 +3,7 @@
 Reformulação do formulário de admissão do Projeto Aurora, com automação do cadastro.
 Projeto Prático de Extensão UniFECAF.
 
-> **Dados reais não vão para este repositório.** Mantenha os valores `[Inserir]` em `Codigo.gs`
+> **Dados reais não vão para este repositório.** Mantenha os valores `[Inserir]` em `Projeto Aurora.gs`
 > ao publicar. Nos testes, use apenas dados fictícios.
 
 ## O que o formulário pede (7 itens, cerca de 2 minutos)
